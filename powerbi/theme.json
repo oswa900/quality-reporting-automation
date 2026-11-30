@@ -1,0 +1,7 @@
+{
+  "name": "Quality Reporting",
+  "dataColors": ["#1F4E79", "#5B7F9E", "#8A9BA8", "#B5C1CA", "#44546A", "#7F8C99"],
+  "background": "#FFFFFF",
+  "foreground": "#252B31",
+  "tableAccent": "#1F4E79"
+}
