@@ -1,0 +1,18 @@
+# Secrets: never commit real credentials
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Files the pipeline can generate again
+data/processed/*
+!data/processed/.gitkeep
+data/rejected/*
+!data/rejected/.gitkeep
+
+# Temporary files created while an Excel workbook is open
+~$*
