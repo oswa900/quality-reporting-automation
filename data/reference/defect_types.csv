@@ -1,0 +1,9 @@
+defect_code,defect_name,category
+DIM,Out of dimension,Dimensional
+SCR,Surface scratch,Visual
+BUR,Burr,Visual
+MIS,Missing component,Assembly
+ALI,Misalignment,Assembly
+TOR,Torque out of range,Assembly
+ELE,Electrical test failure,Functional
+LEA,Leak test failure,Functional
