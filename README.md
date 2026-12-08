@@ -1,5 +1,7 @@
 # Quality Reporting Automation System
 
+[![CI](https://github.com/oswa900/quality-reporting-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/oswa900/quality-reporting-automation/actions/workflows/ci.yml)
+
 A data pipeline that turns weekly Excel inspection files into traceable quality
 reports. It uses Python, PostgreSQL, Excel, and a data model prepared for Power BI.
 
